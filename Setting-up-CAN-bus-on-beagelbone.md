@@ -1,0 +1,8 @@
+# Setting up CAN bus on beagelbone
+
+
+if you just use the official Beaglebone Black Linux image, you can't just use CAN bus immediately there is some procedure you need to be done first.
+
+## Reference
+1. [http://www.thomas-wedemeyer.de/beaglebone-canbus-python.html](http://www.thomas-wedemeyer.de/beaglebone-canbus-python.html)
+
