@@ -5,4 +5,4 @@ if you just use the official Beaglebone Black Linux image, you can't just use CA
 
 ## Reference
 1. [http://www.thomas-wedemeyer.de/beaglebone-canbus-python.html](http://www.thomas-wedemeyer.de/beaglebone-canbus-python.html)
-
+2. [http://ralimtek.com/Can_BBG/](http://ralimtek.com/Can_BBG/)
